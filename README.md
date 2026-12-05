@@ -53,6 +53,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [Polymarket Info](https://github.com/PolyTrader/polymarket-info)
 - [Polymarket Stats](https://github.com/bodino/PolymarketStats)
 - [Polymarket Trader](https://github.com/elielieli909/polymarket-marketmaking)
+- [Polymarket Paper Trading & L3 Backtester](https://github.com/FeraTerra/polymarket-paper-trading) - Open-source (MIT) Polymarket CLOB market-making & L3 FIFO queue-position backtesting template with py-clob-client and Colab notebook
 - [Manifold Market Maker](https://github.com/manifoldmarkets/market-maker)
 - [Manifold Market Maker that uses OpenAI to answer questions](https://github.com/neverix/nevbot)
 

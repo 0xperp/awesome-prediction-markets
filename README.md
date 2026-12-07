@@ -48,6 +48,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
 - [Good Judgement](https://www.gjopen.com/)
+- [SharpWake](https://sharpwake.com/) - Polymarket whale bets with a public record of what copying them returned
 
 ## Respositories
 - [Polymarket Info](https://github.com/PolyTrader/polymarket-info)

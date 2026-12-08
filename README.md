@@ -48,6 +48,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
 - [Good Judgement](https://www.gjopen.com/)
+- [Odds to Edge](https://oddstoedge.com/en/tools/) - Free calculators for Polymarket and Kalshi: fees, odds, expected value, Kelly stake, arbitrage and Monte Carlo
 
 ## Respositories
 - [Polymarket Info](https://github.com/PolyTrader/polymarket-info)

@@ -47,6 +47,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [BaseRateTimes](https://www.baseratetimes.com/) - News through the lens of various prediction markets
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
+- [Dissonance](https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=blackdec) - Cross-venue price gaps across Polymarket, Kalshi, Limitless, ProphetX and Novig, with free Telegram alerts
 - [Good Judgement](https://www.gjopen.com/)
 
 ## Respositories

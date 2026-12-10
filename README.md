@@ -3,6 +3,7 @@
 Overview of of various Prediciton Markets along with selected reading, threads, and various code repositories
 
 ## Markets 
+- [PolyAudit](https://polyaudit.site) - Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 - [Polymarket](https://polymarket.com/ma) 
     - Polygon, USDC
 - [Manifold](manifold.markets) 

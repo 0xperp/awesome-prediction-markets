@@ -55,6 +55,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [Polymarket Trader](https://github.com/elielieli909/polymarket-marketmaking)
 - [Manifold Market Maker](https://github.com/manifoldmarkets/market-maker)
 - [Manifold Market Maker that uses OpenAI to answer questions](https://github.com/neverix/nevbot)
+- [Predictefy SDK & OpenAPI](https://github.com/Predictefy/predictefy-sdk) - Unified prediction-market API, TypeScript/Python SDKs, CLI, and MCP server across 16 live venues (Polymarket, Kalshi, Novig, Limitless, Opinion, Hyperliquid, and more)
 
 ## Lists
 - [0xperp](https://twitter.com/i/lists/1684720466500431872?s=20)

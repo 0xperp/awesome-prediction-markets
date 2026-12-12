@@ -48,6 +48,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
 - [Good Judgement](https://www.gjopen.com/)
+- [PrognosX](https://prognosx.com) - Sports data terminal for Polymarket: match predictions, large-trade tracking and free odds/fee calculators
 
 ## Respositories
 - [Polymarket Info](https://github.com/PolyTrader/polymarket-info)
@@ -55,6 +56,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [Polymarket Trader](https://github.com/elielieli909/polymarket-marketmaking)
 - [Manifold Market Maker](https://github.com/manifoldmarkets/market-maker)
 - [Manifold Market Maker that uses OpenAI to answer questions](https://github.com/neverix/nevbot)
+- [prognosx-sdk](https://github.com/prognosx-grok/prognosx-sdk) - Official Python SDK for PrognosX: converts Polymarket share prices to decimal, American and fractional odds and computes the sports taker fee ([PyPI](https://pypi.org/project/prognosx-sdk/))
 
 ## Lists
 - [0xperp](https://twitter.com/i/lists/1684720466500431872?s=20)

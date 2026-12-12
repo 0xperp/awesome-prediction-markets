@@ -55,6 +55,8 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [Polymarket Trader](https://github.com/elielieli909/polymarket-marketmaking)
 - [Manifold Market Maker](https://github.com/manifoldmarkets/market-maker)
 - [Manifold Market Maker that uses OpenAI to answer questions](https://github.com/neverix/nevbot)
+- [PolyArb OSS](https://github.com/233333hi/polyarb-oss) - Read-only binary prediction-market orderbook vig and Quarter-Kelly math verifier (pure Python stdlib, MIT)
+- [Arb-Radar OSS](https://github.com/233333hi/arb-radar-oss) - Read-only Polymarket, Kalshi, and Manifold cross-venue vig and maker/taker fee-frontier MCP server (MIT)
 
 ## Lists
 - [0xperp](https://twitter.com/i/lists/1684720466500431872?s=20)

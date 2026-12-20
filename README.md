@@ -26,6 +26,8 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
     - on polkadot
 - [Omen](https://omen.eth.limo/)
     - no longer active but here is an [ipfs link](https://bafybeidaqe523nwbyvhvd74jx57eqge2ezkz2lvfofrkczfs5df5jxq33m.ipfs.dweb.link/#/liquidity)
+- [Pariflow](https://pariflow.com)
+    - Prediction markets, live sports/esports, 211 perpetual futures (including Pre-IPO SpaceX/OpenAI/Anthropic), free $10K live-odds demo, and 12 no-signup odds calculators
 
 ## Selected Reading
 - [Prediction Market FAQ](https://astralcodexten.substack.com/p/prediction-market-faq)
@@ -55,6 +57,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [Polymarket Trader](https://github.com/elielieli909/polymarket-marketmaking)
 - [Manifold Market Maker](https://github.com/manifoldmarkets/market-maker)
 - [Manifold Market Maker that uses OpenAI to answer questions](https://github.com/neverix/nevbot)
+- [Pariflow Agent Starter (MCP & CLI)](https://github.com/Aduersarius/pariflow-agent-starter) - 19-tool open-source MCP server & CLI with a $10K paper-trading sandbox for prediction markets and perpetuals
 
 ## Lists
 - [0xperp](https://twitter.com/i/lists/1684720466500431872?s=20)

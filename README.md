@@ -48,6 +48,7 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
 - [Good Judgement](https://www.gjopen.com/)
+- [ProbCall](https://probcall.com) - Free Telegram (@probcall_alerts) and TradingView CALL/SKIP alerts for Polymarket BTC 5-minute Up/Down markets, with a public live record (https://probcall.com/record).
 
 ## Respositories
 - [Polymarket Info](https://github.com/PolyTrader/polymarket-info)

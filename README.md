@@ -48,7 +48,6 @@ Overview of of various Prediciton Markets along with selected reading, threads, 
 - [MetaForecast](https://metaforecast.org/) - Aggregator
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/)
 - [Good Judgement](https://www.gjopen.com/)
-- 
 - [Flow15m](https://flow15m.com/) - Live 15-minute crypto odds, fee math, and cross-venue comparison across Kalshi and Polymarket
 
 
